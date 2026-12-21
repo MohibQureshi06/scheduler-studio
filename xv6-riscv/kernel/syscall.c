@@ -83,6 +83,7 @@ argstr(int n, char *buf, int max)
 // Prototypes for the functions that handle system calls.
 extern uint64 sys_fork(void);
 extern uint64 sys_exit(void);
+extern uint64 sys_getpcount(void);
 extern uint64 sys_wait(void);
 extern uint64 sys_pipe(void);
 extern uint64 sys_read(void);
@@ -122,6 +123,8 @@ static uint64 (*syscalls[])(void) = {
   [SYS_fstat]   = sys_fstat,
   [SYS_chdir]   = sys_chdir,
   [SYS_dup]     = sys_dup,
+[SYS_getpcount]   sys_getpcount,
+
   [SYS_getpid]  = sys_getpid,
   [SYS_sbrk]    = sys_sbrk,
   [SYS_pause]   = sys_pause,

@@ -46,3 +46,4 @@ entry("sync");
 entry("getproctimes");
 entry("setpriority");
 entry("getcpuload");
+entry("getpcount");

@@ -170,3 +170,9 @@ sys_getcpuload(void)
     return -1;
   return busy_ticks[cpu];
 }
+
+uint64
+sys_getpcount(void)
+{
+  return get_active_proc_count();
+}

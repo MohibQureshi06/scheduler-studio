@@ -11,6 +11,7 @@ int getproctimes(int pid, struct proctimes *pt);
 int setpriority(int pid, int prio);
 int getcpuload(int cpu);
 int fork(void);
+int getpcount(void);
 int exit(int) __attribute__((noreturn));
 int wait(int *);
 int pipe(int *);

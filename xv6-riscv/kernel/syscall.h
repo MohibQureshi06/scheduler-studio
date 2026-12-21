@@ -25,3 +25,4 @@
 #define SYS_getproctimes 22
 #define SYS_setpriority  23
 #define SYS_getcpuload   24
+#define SYS_getpcount 25
